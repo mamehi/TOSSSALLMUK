@@ -1,0 +1,8 @@
+跑啊跑啊洪民澤换掉换掉KakaoTalk界面
+从Toss请来的高管衬衫上散发着陈腐气味的部长式情调
+挟持五千万国民当人质以此积累投资组合业绩的话
+真酷真刺激KakaoTalk万岁无敌的中间商KakaoTalk
+跑啊跑啊洪民澤换掉它换掉KakaoTalk的界面
+简直就像是压榨毫无生产力的内需型企业佃农的庄园管事
+明明推出了KakaoWork自己公司却用Slack
+真酷真刺激KakaoTalk万岁无敌的中间商KakaoTalk
